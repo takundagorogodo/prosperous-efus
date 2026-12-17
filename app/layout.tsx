@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Newsreader, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
-
+import Footer from "@/components/Footer";
 
 const newsreader = Newsreader({
   subsets: ["latin"],
