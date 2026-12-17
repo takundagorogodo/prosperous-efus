@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Newsreader, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Header";
+
 
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -22,7 +24,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${newsreader.variable} ${sourceSans.variable}`}>
-      <body>{children}</body>
+            <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }

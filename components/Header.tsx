@@ -25,7 +25,7 @@ export default function Header() {
         <div className="flex items-center justify-between py-3">
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/prosperous-efus-logo.png"
+              src="/pe-logo-silver.png"
               alt=""
               width={1606}
               height={811}
