@@ -20,8 +20,8 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="border-b border-silver bg-navy text-white">
-      <div className="mx-auto max-w-6xl px-6">
+        <header className="border-b border-silver bg-navy px-6 text-white">
+      <div className="mx-auto max-w-6xl">
         <div className="flex items-center justify-between py-3">
           <Link href="/" className="flex items-center gap-3">
             <Image
