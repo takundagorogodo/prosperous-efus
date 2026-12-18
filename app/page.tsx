@@ -117,6 +117,58 @@ export default function Home() {
           Sample content for design purposes only.
         </p>
       </section>
+            <section className="px-6 py-14">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="border-b border-silver pb-2 font-headline text-[28px] text-navy">
+            Latest videos
+          </h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-3">
+            {[1, 2, 3].map((n) => (
+              <div key={n}>
+                <div className="flex aspect-video items-center justify-center bg-navy text-silver">
+                  Video placeholder
+                </div>
+                <p className="mt-2 font-headline text-xl text-navy">
+                  Sample video title
+                </p>
+              </div>
+            ))}
+          </div>
+          <a
+            href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-block text-link underline"
+          >
+            Visit our YouTube channel
+          </a>
+        </div>
+      </section>
+
+      <section className="bg-navy px-6 py-14 text-white">
+        <div className="mx-auto max-w-2xl">
+          <h2 className="font-headline text-[28px]">Newsletter</h2>
+          <p className="mt-2 text-silver">
+            Get new stories in your inbox. Signup is coming soon.
+          </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <input
+              type="email"
+              disabled
+              placeholder="Your email address"
+              aria-label="Email address"
+              className="flex-1 bg-white px-4 py-3 text-ink opacity-60"
+            />
+            <button
+              type="button"
+              disabled
+              className="border border-silver px-6 py-3 opacity-60"
+            >
+              Coming soon
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
