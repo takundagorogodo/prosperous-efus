@@ -63,6 +63,60 @@ export default function Home() {
           </div>
         </div>
       </section>
+            <section className="bg-mist px-6 py-14">
+        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2">
+          <div>
+            <h2 className="border-b border-silver pb-2 font-headline text-[28px] text-navy">
+              Featured interviews
+            </h2>
+            <ul className="mt-6 space-y-6">
+              {[
+                "Sample interview with a student leader",
+                "Sample interview with a faculty member",
+              ].map((title) => (
+                <li key={title} className="flex gap-4">
+                  <div className="h-20 w-20 shrink-0 bg-silver" />
+                  <div>
+                    <p className="text-sm uppercase tracking-widest text-link">
+                      Interview
+                    </p>
+                    <h3 className="font-headline text-xl text-navy">{title}</h3>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="border-b border-silver pb-2 font-headline text-[28px] text-navy">
+              Upcoming events
+            </h2>
+            <ul className="mt-6 space-y-6">
+              {[
+                "Sample campus event announcement",
+                "Sample club activity announcement",
+              ].map((title) => (
+                <li key={title} className="flex gap-4">
+                  <div className="flex h-20 w-20 shrink-0 items-center justify-center bg-navy text-center text-sm text-white">
+                    Date
+                    <br />
+                    TBA
+                  </div>
+                  <div>
+                    <p className="text-sm uppercase tracking-widest text-link">
+                      Event
+                    </p>
+                    <h3 className="font-headline text-xl text-navy">{title}</h3>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <p className="mx-auto mt-8 max-w-6xl text-base text-ink/70">
+          Sample content for design purposes only.
+        </p>
+      </section>
     </main>
   );
 }
