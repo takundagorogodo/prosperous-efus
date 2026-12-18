@@ -60,8 +60,10 @@ export default function ArticlesPage() {
                 <p className="mt-3 text-sm uppercase tracking-widest text-link">
                   {item.category}
                 </p>
-                <h2 className="mt-1 font-headline text-2xl text-navy">
-                  {item.title}
+                                <h2 className="mt-1 font-headline text-2xl text-navy">
+                  <Link href="/articles/sample-article" className="hover:underline">
+                    {item.title}
+                  </Link>
                 </h2>
                 <p className="mt-2 text-base">Placeholder summary text.</p>
               </article>
