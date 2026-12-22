@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+
+export const metadata = { title: "Interviews", description: "Conversations with students, faculty and university leaders." };
 const categories = [
   "All",
   "Students",
