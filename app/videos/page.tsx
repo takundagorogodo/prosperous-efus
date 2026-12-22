@@ -1,3 +1,4 @@
+export const metadata = { title: "Videos", description: "Interviews, campus reports and event coverage on video." };
 const categories = [
   "All",
   "Interviews",
