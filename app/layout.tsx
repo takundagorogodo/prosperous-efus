@@ -15,8 +15,12 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  title: "Prosperous EFUS",
-  description: "Stories That Inspire. Voices That Matter.",
+  title: {
+    default: "Prosperous EFUS",
+    template: "%s | Prosperous EFUS",
+  },
+  description:
+    "Independent digital media platform covering campus news, interviews, student achievements and events, starting with Aditya University.",
 };
 
 export default function RootLayout({
