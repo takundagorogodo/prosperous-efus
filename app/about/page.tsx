@@ -1,3 +1,4 @@
+export const metadata = { title: "About", description: "About Prosperous EFUS, an independent digital media platform." };
 export default function AboutPage() {
   return (
     <main>
