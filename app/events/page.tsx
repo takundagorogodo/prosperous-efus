@@ -1,4 +1,5 @@
 import Link from "next/link";
+export const metadata = { title: "Events", description: "Campus event announcements, coverage and reports." };
 
 const sections = ["Upcoming events", "Past event reports"];
 
