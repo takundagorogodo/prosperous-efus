@@ -1,3 +1,6 @@
+export const metadata = { title: "Contact", description: "Contact Prosperous EFUS for enquiries, interview requests and collaborations." };
+
+
 const reasons = [
   "General enquiry",
   "Interview request",
