@@ -1,3 +1,4 @@
+export const metadata = { title: "Submit a story", description: "Send us a campus story, achievement, event announcement or news tip." };
 const types = [
   "Achievement",
   "Campus story",
