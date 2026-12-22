@@ -1,3 +1,5 @@
+export const metadata = { title: "Achievements", description: "Student and faculty achievements." };
+
 const categories = [
   "Placement success",
   "Academic excellence",
