@@ -1,5 +1,5 @@
 import Link from "next/link";
-
+export const metadata = { title: "Sample page", robots: { index: false } };
 const questions = [
   "Sample question one goes here?",
   "Sample question two goes here?",

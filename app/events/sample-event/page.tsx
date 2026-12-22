@@ -1,5 +1,5 @@
 import Link from "next/link";
-
+export const metadata = { title: "Sample page", robots: { index: false } };
 export default function SampleEventPage() {
   return (
     <main>
