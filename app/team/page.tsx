@@ -1,3 +1,5 @@
+export const metadata = { title: "Our team", description: "The people behind Prosperous EFUS." };
+
 const roles = [
   "Journalists",
   "Reporters",
