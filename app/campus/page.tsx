@@ -1,3 +1,4 @@
+export const metadata = { title: "Campus", description: "Campus news, clubs, announcements and student experiences." };
 const topics = [
   "Campus news",
   "Student activities",
